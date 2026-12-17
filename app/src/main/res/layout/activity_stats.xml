@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="22dp"
+    android:background="@color/background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Financial Statistics"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:paddingBottom="30dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Income"/>
+
+    <TextView
+        android:id="@+id/totalIncome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rs. 0"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/income"
+        android:paddingBottom="25dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Expenses"/>
+
+    <TextView
+        android:id="@+id/totalExpense"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rs. 0"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/expense"
+        android:paddingBottom="25dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Balance"/>
+
+    <TextView
+        android:id="@+id/totalBalance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rs. 0"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"/>
+
+</LinearLayout>

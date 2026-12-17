@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Heading -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Budget Management"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan your spending and save more!"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:paddingTop="5dp"
+            android:paddingBottom="22dp"/>
+
+        <!-- Budget Card -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:cardBackgroundColor="@color/primary">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MONTHLY BUDGET"
+                    android:textColor="#D8F5E6"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:id="@+id/budgetAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rs. 0"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:paddingTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/monthText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Current Month"
+                    android:textColor="#D8F5E6"
+                    android:paddingTop="5dp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Spent -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Spent"
+                    android:textSize="15sp"/>
+
+                <TextView
+                    android:id="@+id/spentAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rs. 0"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/expense"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Budget Usage"
+                    android:paddingTop="18dp"/>
+
+                <ProgressBar
+                    android:id="@+id/budgetProgress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="@color/income"
+                    android:progressBackgroundTint="#DDDDDD"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:id="@+id/percentageText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0% used"
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Remaining -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            app:cardCornerRadius="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Remaining Budget"/>
+
+                <TextView
+                    android:id="@+id/remainingAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rs. 0"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/income"
+                    android:paddingTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/budgetMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Set your monthly budget to get started."
+                    android:textSize="14sp"
+                    android:paddingTop="8dp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Set Budget -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Your Monthly Budget"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:paddingTop="25dp"
+            android:paddingBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/budgetInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter budget amount"
+            android:inputType="numberDecimal"
+            android:padding="15dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveBudgetButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Save Monthly Budget"
+            android:layout_marginTop="15dp"
+            app:cornerRadius="14dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
